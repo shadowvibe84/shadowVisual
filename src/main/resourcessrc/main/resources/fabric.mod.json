@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowvisuals",
+  "version": "${version}",
+  "name": "shadowVisuals",
+  "description": "Красивый и плавный HUD",
+  "authors": ["shadowvibe84"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.shadowvisuals.ShadowVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
